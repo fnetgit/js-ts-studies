@@ -10,7 +10,7 @@ v5 como plugin) e a UI foi quebrada em componentes reutilizáveis.
 - Tailwind CSS v4 (via `@tailwindcss/vite`)
 - daisyUI v5 (plugin do Tailwind)
 - @phosphor-icons/react para os ícones
-- ESLint 9 (flat config) + typescript-eslint
+- ESLint 10 (flat config) + typescript-eslint
 
 ## Estrutura
 
