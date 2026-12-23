@@ -1,4 +1,6 @@
 allowBuilds:
   esbuild: true
+minimumReleaseAgeExclude:
+  - axios@1.23.0
 overrides:
   'minimatch@>=7.0.0 <11.0.10': '>=11.0.10'
